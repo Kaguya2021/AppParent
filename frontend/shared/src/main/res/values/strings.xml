@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_parent_name">PARENT</string>
+    <string name="app_saper_name">SAPER</string>
+
+    <string name="nav_map">Карта</string>
+    <string name="nav_activity">Активность</string>
+    <string name="nav_alerts">События</string>
+    <string name="nav_family">Семья</string>
+    <string name="nav_cabinet">Кабинет</string>
+    <string name="nav_permissions">Разрешения</string>
+    <string name="nav_notes">Заметки</string>
+
+    <string name="gps_active">GPS активен</string>
+    <string name="gps_disabled">GPS отключён</string>
+    <string name="net_online">Сеть есть</string>
+    <string name="net_offline">Нет сети</string>
+
+    <string name="saper_welcome_title">Добро пожаловать в SAPER</string>
+    <string name="saper_welcome_subtitle">Семейный помощник, заметки и прозрачная связь с родителем. Никакой скрытой слежки — вы всегда видите, какие данные передаются.</string>
+    <string name="enter_family_code">Введите 6-значный код семьи</string>
+    <string name="confirm_pairing">Подключить устройство</string>
+    <string name="disconnect_device">Отключить устройство и отозвать доступ</string>
+
+    <string name="sos_button">SOS — Нужна помощь</string>
+    <string name="send_voice">Отправить голосовое</string>
+    <string name="send_photo">Отправить фото</string>
+    <string name="call_parent">Позвонить родителю</string>
+    <string name="call_child">Позвонить ребёнку</string>
+
+    <string name="usage_access_missing">Доступ к статистике использования отключён ребёнком или в системе Android.</string>
+    <string name="location_stale_warning">Данные геолокации устарели или передача приостановлена на устройстве ребёнка.</string>
+</resources>

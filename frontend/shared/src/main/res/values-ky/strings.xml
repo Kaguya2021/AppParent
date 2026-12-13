@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_parent_name">PARENT</string>
+    <string name="app_saper_name">SAPER</string>
+
+    <string name="nav_map">Карта</string>
+    <string name="nav_activity">Активдүүлүк</string>
+    <string name="nav_alerts">Окуялар</string>
+    <string name="nav_family">Үй-бүлө</string>
+    <string name="nav_cabinet">Кабинет</string>
+    <string name="nav_permissions">Уруксаттар</string>
+    <string name="nav_notes">Белгилер</string>
+
+    <string name="gps_active">GPS иштеп жатат</string>
+    <string name="gps_disabled">GPS өчүрүлгөн</string>
+    <string name="net_online">Интернет бар</string>
+    <string name="net_offline">Интернет жок</string>
+
+    <string name="saper_welcome_title">SAPER колдонмосуна кош келиңиз</string>
+    <string name="saper_welcome_subtitle">Үй-бүлөлүк жардамчы, белгилер жана ата-эне менен ачык байланыш. Жашыруун көзөмөл жок — кайсы маалыматтар жөнөтүлөрүн ар дайым көрөсүз.</string>
+    <string name="enter_family_code">6 орундуу үй-бүлө кодун киргизиңиз</string>
+    <string name="confirm_pairing">Түзмөктү туташтыруу</string>
+    <string name="disconnect_device">Түзмөктү ажыратуу жана уруксатты кайтарып алуу</string>
+
+    <string name="sos_button">SOS — Жардам керек</string>
+    <string name="send_voice">Үн билдирүү жөнөтүү</string>
+    <string name="send_photo">Сүрөт жөнөтүү</string>
+    <string name="call_parent">Ата-энеге чалуу</string>
+    <string name="call_child">Балага чалуу</string>
+
+    <string name="usage_access_missing">Колдонмолорду колдонуу статистикасына уруксат өчүрүлгөн.</string>
+    <string name="location_stale_warning">Геолокация маалыматы эскирген же баланын түзмөгүндө өчүрүлгөн.</string>
+</resources>
